@@ -1,0 +1,73 @@
+# Environment variables (contains secrets)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Module Nexus (frontend)
+module-nexus/node_modules/
+module-nexus/dist/
+module-nexus/.env
+module-nexus/.vite/
+
+# Build/tool caches
+.cache/
+.vite/
+
+# Testing / typing caches
+.pytest_cache/
+.mypy_cache/
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
